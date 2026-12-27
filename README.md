@@ -1,6 +1,8 @@
 <div align="center">
 
-# مشكاة | AL-Mishkat
+# المشكاة | AL-Mishkat
+
+### الموقع الرسمي: [al-mishkat.bond](https://al-mishkat.bond)
 
 ### تطبيق أندرويد لتسميع وحفظ القرآن الكريم بالذكاء الاصطناعي
 
@@ -11,7 +13,7 @@
 
 </div>
 
-> هذا المستودع مخصص لتنزيلات وإصدارات تطبيق «مشكاة» الرسمية فقط. كود التطبيق يُطوَّر في مستودع خاص منفصل.
+> هذا المستودع مخصص لتنزيلات وإصدارات تطبيق «المشكاة» الرسمية فقط. كود التطبيق يُطوَّر في مستودع خاص منفصل. الموقع الرسمي للتطبيق: https://al-mishkat.bond
 
 ## تنزيل التطبيق
 
@@ -25,9 +27,9 @@ https://github.com/UltraCood/AL-Mishkat-Releases/releases/latest/download/AL-Mis
 
 بعد تنزيل الملف، افتحه على هاتف أندرويد ووافق على التثبيت. قد يطلب أندرويد السماح للمتصفح أو مدير الملفات بتثبيت التطبيقات من هذا المصدر في أول مرة.
 
-## ما هو «مشكاة»؟
+## ما هو «المشكاة»؟
 
-«مشكاة» رفيق لحفظ القرآن الكريم وتسميعه، يساعدك على القراءة من الذاكرة، واكتشاف مواضع الخطأ، ومراجعة ملاحظات الحفظ واللفظ والتجويد بصورة منظمة.
+«المشكاة» رفيق لحفظ القرآن الكريم وتسميعه، يساعدك على القراءة من الذاكرة، واكتشاف مواضع الخطأ، ومراجعة ملاحظات الحفظ واللفظ والتجويد بصورة منظمة.
 
 ### أبرز المزايا
 
@@ -46,11 +48,11 @@ https://github.com/UltraCood/AL-Mishkat-Releases/releases/latest/download/AL-Mis
 
 | المسار | التسميع | التقرير |
 |:---:|:---:|:---:|
-| <img src="assets/screenshots/path.png" width="220" alt="مسار الحفظ في مشكاة"> | <img src="assets/screenshots/recitation.png" width="220" alt="شاشة التسميع في مشكاة"> | <img src="assets/screenshots/report.png" width="220" alt="تقرير التسميع والتجويد في مشكاة"> |
+| <img src="assets/screenshots/path.png" width="220" alt="مسار الحفظ في المشكاة"> | <img src="assets/screenshots/recitation.png" width="220" alt="شاشة التسميع في المشكاة"> | <img src="assets/screenshots/report.png" width="220" alt="تقرير التسميع والتجويد في المشكاة"> |
 
 | التعرّف التلقائي | المصحف | تقدمي |
 |:---:|:---:|:---:|
-| <img src="assets/screenshots/auto-recognition.png" width="220" alt="التعرّف التلقائي على الآية في مشكاة"> | <img src="assets/screenshots/mushaf.png" width="220" alt="المصحف المدمج في مشكاة"> | <img src="assets/screenshots/progress.png" width="220" alt="تقدم الحفظ وسجلات التسميع في مشكاة"> |
+| <img src="assets/screenshots/auto-recognition.png" width="220" alt="التعرّف التلقائي على الآية في المشكاة"> | <img src="assets/screenshots/mushaf.png" width="220" alt="المصحف المدمج في المشكاة"> | <img src="assets/screenshots/progress.png" width="220" alt="تقدم الحفظ وسجلات التسميع في المشكاة"> |
 
 </div>
 
@@ -62,7 +64,7 @@ https://github.com/UltraCood/AL-Mishkat-Releases/releases/latest/download/AL-Mis
 
 ## التحديث
 
-عند توفر إصدار أحدث، يعرض التطبيق تنبيه التحديث من داخله ويوجّهك إلى رابط التنزيل المباشر. تثبيت الإصدار الأحدث فوق النسخة الحالية يحافظ على بياناتك ما دمت تستخدم النسخة الرسمية الموقعة بالمفتاح نفسه.
+عند توفر إصدار أحدث، يعرض التطبيق صفحة تحديث من داخله ويوجّهك إلى الموقع الرسمي https://al-mishkat.bond لتنزيل الإصدار الأحدث. تثبيت الإصدار الأحدث فوق النسخة الحالية يحافظ على بياناتك ما دمت تستخدم النسخة الرسمية الموقعة بالمفتاح نفسه.
 
 ## التحقق من الملف
 
@@ -74,17 +76,19 @@ https://github.com/UltraCood/AL-Mishkat-Releases/releases/latest/download/AL-Mis
 
 ## المجتمع والدعم
 
-- [قناة ومجتمع مشكاة على Telegram](https://t.me/ALMishkatAPP)
+- [الموقع الرسمي لتطبيق المشكاة](https://al-mishkat.bond)
+
+- [قناة ومجتمع المشكاة على Telegram](https://t.me/ALMishkatAPP)
 - [الدعم الفني على Telegram](https://t.me/ALMishkatSupport)
 
 ## ملاحظة
 
-لا تنزّل «مشكاة» إلا من هذا المستودع أو من الموقع الرسمي أو من رابط التحديث داخل التطبيق. أي نسخة من مصدر آخر قد تكون معدّلة أو غير موثوقة.
+لا تنزّل «المشكاة» إلا من هذا المستودع أو من الموقع الرسمي أو من رابط التحديث داخل التطبيق. أي نسخة من مصدر آخر قد تكون معدّلة أو غير موثوقة.
 
 ---
 
 <div align="center">
 
-**مشكاة — نورٌ على طريق الحفظ**
+**المشكاة — نورٌ على طريق الحفظ**
 
 </div>
